@@ -1,5 +1,5 @@
 /* يحفظ واجهة المنصة على الجهاز لتفتح بسرعة. لا يحفظ أي بيانات أو ملفات من قاعدة البيانات. */
-const C = 'control-2', CORE = ['./', 'style.css', 'app.js', 'backend.js', 'config.js', 'lib/supabase.js', 'img/logo.png', 'manifest.webmanifest'];
+const C = 'control-3', CORE = ['./', 'style.css', 'app.js', 'backend.js', 'config.js', 'lib/supabase.js', 'img/logo.png', 'manifest.webmanifest'];
 addEventListener('install', e => { skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(CORE))); });
 addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('control-') && x !== C).map(x => caches.delete(x)))).then(() => clients.claim())));
 addEventListener('fetch', e => {

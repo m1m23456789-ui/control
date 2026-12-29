@@ -107,3 +107,5 @@ section.in{padding-block:22px}
 @media(min-width:901px){.scene svg{width:170%;margin-inline:-35%}}
 #more{display:grid;gap:10px}#more>button{min-height:52px;width:100%}
 @media(max-width:560px){.home .top small{display:none}.home .top h1{font-size:16px}.home .top>button:first-child{gap:8px}#acc{padding:4px 12px 4px 10px}}
+#ibar{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#0b5a3f;color:#fff}#ibar img{border-radius:12px;flex:none}#ibar p{margin:0;flex:1;min-width:0;line-height:1.4}#ibar b{display:block;font-size:17px}#ibar span{font-size:14px;color:#d6f0e2}#ibar button{border:0;border-radius:22px;min-height:44px;padding:0 18px;font-weight:600;font-size:16px;white-space:nowrap;flex:none}#ibar .main{background:#fff;color:#0b5a3f}#ibar .txt{background:none;color:#fff;padding:0 6px}
+@media(max-width:380px){#ibar{gap:8px;padding:10px}#ibar img{display:none}}
